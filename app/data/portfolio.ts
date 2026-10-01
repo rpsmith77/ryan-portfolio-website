@@ -11,7 +11,7 @@ export type ProjectData = {
     description: string;
     builtWith: readonly string[];
     image?: string;
-    website: string;
+    website?: string;
 };
 
 export const jobs = [
@@ -57,17 +57,16 @@ export const featuredProjects = [
         website: 'https://rpsmith77.github.io/wait_times/',
     },
     {
-        title: 'RedDictio',
-        subtitle: 'Uses machine learning to analyze subreddit comments for hate and toxicity.',
-        description: 'RedDictio was a team project to test our ability to build a webpage, connect it to a hosted database, scrape comments from Reddit, and score them with a neural network. It touched on a bit of everything: database design, data engineering, data science, machine learning, cloud computing, and web development.',
-        builtWith: ['Python', 'Flask', 'API', 'Google Cloud', 'AWS', 'Docker', 'SQL', 'Keras'],
-        image: '/reddit.svg',
-        website: 'https://github.com/rpsmith77/RedDictio',
+        title: 'Live MLB Scoreboard (Wrigley Field Replica)',
+        subtitle: 'A replica of Wrigley Field\'s hand-operated scoreboard, built from 15 LED panels and driven by live MLB data.',
+        description: 'A Python service on a Raspberry Pi tracks every game in progress through the MLB Stats API. A Rust renderer turns that into frames, and Rust firmware on an RP2350 microcontroller drives the panels. A Svelte web app controls the board and can pull up any date back to 1901 from an archive of more than 45,000 days of games. The software is running on a Raspberry Pi and Pico now, and the full 15-panel build is in progress.',
+        builtWith: ['Python', 'Rust', 'TypeScript', 'Svelte', 'Raspberry Pi', 'RP2350', 'WebSockets', 'SQLite', 'Docker Compose'],
+        image: '/baseball-field-1-svgrepo-com.svg',
     },
     {
         title: 'Accessible Generative Art',
         subtitle: 'Randomly generated art that intentionally uses a color-blind-friendly color palette.',
-        description: 'Art should be accessible. About 5% of the world has some form of color blindness, but it\'s rarely considered when something is being designed — not out of malice, just because most designers never run into the problem themselves. My program makes a conscious effort to include people with color blindness by using a color-blind-friendly palette. It randomly generates art and saves it as an SVG, randomizing the background color, number of shapes, and shape types along the way. Since it\'s SVG, the art scales losslessly.',
+        description: 'Art should be accessible. About 5% of the world has some form of color blindness, but it\'s rarely considered when something is being designed. That\'s not out of malice; most designers just never run into the problem themselves. My program makes a conscious effort to include people with color blindness by using a color-blind-friendly palette. It randomly generates art and saves it as an SVG, randomizing the background color, number of shapes, and shape types along the way. Since it\'s SVG, the art scales losslessly.',
         builtWith: ['Python', 'Hackathon', 'Award-Winning', 'Pycairo', 'SVG', 'NumPy'],
         image: '/art-gallery.svg',
         website: 'https://devpost.com/software/generative-art-z7swoc',
@@ -75,6 +74,13 @@ export const featuredProjects = [
 ] satisfies readonly ProjectData[];
 
 export const otherProjects = [
+    {
+        title: 'RedDictio',
+        subtitle: 'Uses machine learning to analyze subreddit comments for hate and toxicity.',
+        description: 'RedDictio was a team project to test our ability to build a webpage, connect it to a hosted database, scrape comments from Reddit, and score them with a neural network. It touched on a bit of everything: database design, data engineering, data science, machine learning, cloud computing, and web development.',
+        builtWith: ['Python', 'Flask', 'API', 'Google Cloud', 'AWS', 'Docker', 'SQL', 'Keras'],
+        website: 'https://github.com/rpsmith77/RedDictio',
+    },
     {
         title: 'Military-to-Civilian Terminology Translation Tool: Analysis of Job Data in Technology',
         subtitle: 'Using real job postings to help veterans make resumes to transition from military to civilian jobs.',
@@ -106,7 +112,7 @@ export const otherProjects = [
     {
         title: 'Pathfinding Visualizer',
         subtitle: 'KnightHacks 2020 entry: visualizes how the A* pathfinding algorithm works.',
-        description: 'The user picks the start and end nodes and can place walls or obstacles on the grid. The program then runs a pathfinding algorithm — A* in this case — to find the shortest path, visualizing which nodes it searches along the way and the final path it finds. It\'s a handy way to see how different pathfinding algorithms behave in different scenarios.',
+        description: 'The user picks the start and end nodes and can place walls or obstacles on the grid. The program then runs a pathfinding algorithm (A* in this case) to find the shortest path, visualizing which nodes it searches along the way and the final path it finds. It\'s a handy way to see how different pathfinding algorithms behave in different scenarios.',
         builtWith: ['Python', 'Pygame', 'A*', 'PyCharm'],
         website: 'https://github.com/rpsmith77/KnightHacks',
     },

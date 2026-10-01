@@ -3,8 +3,8 @@ import Image from "next/image"
 import type {ProjectData} from "@/app/data/portfolio";
 
 const Project = ({title, subtitle, description, builtWith, image, website}: ProjectData) => {
-    return (
-        <a href={website} className={styles.project} target="_blank" rel="noopener noreferrer">
+    const content = (
+        <>
             {image && <Image className={styles.image}
                              src={image}
                              alt=""
@@ -24,9 +24,18 @@ const Project = ({title, subtitle, description, builtWith, image, website}: Proj
                         return <span key={index}>and {tool}.</span>;
                     }
                 })}</p>
-                <span className={styles.visuallyHidden}>(opens in a new tab)</span>
             </div>
+        </>
+    );
 
+    if (!website) {
+        return <div className={styles.project}>{content}</div>;
+    }
+
+    return (
+        <a href={website} className={styles.project} target="_blank" rel="noopener noreferrer">
+            {content}
+            <span className={styles.visuallyHidden}>(opens in a new tab)</span>
         </a>
     );
 }

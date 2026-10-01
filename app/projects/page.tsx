@@ -35,7 +35,7 @@ export default function Projects() {
                         '@type': 'CreativeWork',
                         name: project.title,
                         description: project.subtitle,
-                        url: project.website,
+                        ...(project.website && {url: project.website}),
                         author: {
                             '@type': 'Person',
                             name: 'Ryan Smith',
