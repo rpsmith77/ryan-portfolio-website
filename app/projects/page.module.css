@@ -9,17 +9,6 @@
     text-align: center;
 }
 
-.typingText::after {
-    content: '|';
-    animation: blink 1s steps(2) infinite;
-}
-
-@keyframes blink {
-    0% {
-        opacity: 0;
-    }
-}
-
 .featuredProjects {
     display: grid;
     grid-template-columns: 1fr;
@@ -58,22 +47,6 @@
     justify-items: start;
     gap: 1rem;
     padding: 1rem;
-}
-
-.featuredProjects > .project > .text > .title {
-
-}
-
-.featuredProjects > .project > .text > .subtitle {
-
-}
-
-.featuredProjects > .project > .text > .description {
-
-}
-
-.featuredProjects > .project > .text > .builtWith {
-
 }
 
 .featuredProjects > .project > .image {
