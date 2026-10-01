@@ -26,7 +26,7 @@ export default function Home() {
                 <div className={styles.heroSection}>
                     <div className={styles.heroText}>
                         <p className={styles.welcome}><HandWave/> Welcome!</p>
-                        <h1 className={styles.heroGradientText}>
+                        <h1 className={styles.heroAccentText}>
                             <span className={styles.heroNormalText}>I&apos;m </span>
                             Ryan Smith
                             <span className={styles.heroNormalText}>.<br/>I make </span>

@@ -18,7 +18,7 @@
     font-weight: 700;
 }
 
-.heroGradientText {
+.heroAccentText {
     color: #fff;
     background: var(--accent);
     -webkit-background-clip: text;
